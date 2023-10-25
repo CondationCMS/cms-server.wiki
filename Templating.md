@@ -2,7 +2,7 @@
 * [Pebble](https://pebbletemplates.io/)
 * [Apache Freemarker](https://freemarker.apache.org/)
 
-For information about configuration of template engien to be used see the [per host config](/installation#per-host-config)
+For information about configuration of template engien to be used see the [per host config](https://github.com/thmarx/cms/wiki/Installation#per-host-config)
 
 ### Navigation
 
