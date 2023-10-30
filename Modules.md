@@ -13,3 +13,12 @@ modules:
     - thymeleaf-module
     - freemarker-module
 ```
+
+## Markdown renderer
+* flexmark-module
+* markedjs-module
+
+## Template engines
+* freemarker-module
+* pebble-module
+* thymeleaf-module
