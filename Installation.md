@@ -28,11 +28,9 @@ The per host config is not shared between virtual hosts.
 
 *hostname* is the hostname under witch the virtual host should be reachable.  
 *tempate.engine* the template engine to be used for this virtual host. 
-Your options here are currently _freemarker_, _thymeleaf_ and _pebble_.
-Default template engine is _freemarker_.  
+Your options here are currently _freemarker_, _thymeleaf_ and _pebble_. 
 *markdown.engine* the markdown rendering engine used for this virtual host.
-Options are _flexmark_ and _markd_.
-Default markdown engine is _flexmark_.
+Options are _flexmark_ and _markedjs_.
 *modules.active*, all used module have to be listed here. In case you miss one, maybe there will be no markdown renderer available. Most times you just need one markdown renderer and one template engine.
 
 **Example host config**
