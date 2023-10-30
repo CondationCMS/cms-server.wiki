@@ -41,6 +41,10 @@ template:
   engine: thymeleaf
 markdown:
   engine: flexmark
+modules:
+  active:
+    - flexmark-module
+    - thymeleaf-module
 ```
 
 ## Starting
