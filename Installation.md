@@ -33,6 +33,7 @@ Default template engine is _freemarker_.
 *markdown.engine* the markdown rendering engine used for this virtual host.
 Options are _flexmark_ and _markd_.
 Default markdown engine is _flexmark_.
+*modules.active*, all used module have to be listed here. In case you miss one, maybe there will be no markdown renderer available. Most times you just need one markdown renderer and one template engine.
 
 **Example host config**
 ```yaml
