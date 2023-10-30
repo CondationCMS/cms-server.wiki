@@ -1,1 +1,1 @@
-Welcome to the cms wiki!
+This repository contains a java based flat file cms.
