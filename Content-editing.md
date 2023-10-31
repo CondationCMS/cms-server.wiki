@@ -30,14 +30,13 @@ You can have multiple content files for the same section.
 Each section can have its own rendering template.
 
 ### Naming convention
-Assume you content page is names: index.md
+Assume you content page is names: _index.md_
 
-Your sections must be named as follows: index.<section_name>.md  
+Your sections must be named as follows: _index.<section_name>.md_  
 for example: index.content.md
 
-If your sections must be in a specific order, use this naming: index.<section_name>.<index>.md  
-for example: index.content.1.md
-index.content.2.md
+If your sections must be in a specific order, use this naming: _index.<section_name>.<index>.md_  
+for example: index.content.1.md and index.content.2.md
 
 ### Accessing sections in template code
 ```html
