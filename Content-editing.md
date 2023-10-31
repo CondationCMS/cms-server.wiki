@@ -1,7 +1,8 @@
 ## Content file format
-```markdownd
+```markdown
 ---
 title: Startpage
+description: "header is in yaml"
 ---
 
 Here comes the content of your page, formatted with markdown
