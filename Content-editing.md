@@ -1,22 +1,18 @@
 ## Content file format
+
+Content Files contains to areas. The header or metadata and the content area.
+
+### Example content file
 ```markdown
 ---
 title: Startpage
 description: "header is in yaml"
+template: start.html
 ---
 
 Here comes the content of your page, formatted with markdown
 ```
-Frontematter header is default yaml!
 
-Content Files contains to areas. The header and the content area.
-
-The header area is default frontmatter. You can add any valid yaml definition here.
-
-The content area is default markdown.
-
-Sections are one of the extrem cool parts.
-Sections help you manage your content much more efficiently.
 ## Header 
 ### Menu options
 If you use the navigationFunction to build the menu of your site, there are some options to influence the menu entry for a node.
@@ -25,4 +21,25 @@ menu:
     title: The Blog
     position: 100
     visible: false
+```
+
+## Sections
+Whenever you need to provide more complex content on a page, sections come in handy. 
+Sections are just like simple content pages, but are not found via the nodeListFunction or navigationFunction, but are assigned to a page.
+You can have multiple content files for the same section.
+
+### Naming convention
+Assume you content page is names: index.md
+Your sections must be named as follows: index.<section_name>.md
+for example: index.content.md
+If your sections must be in a specific order, use this naming: index.<section_name>.<index>.md
+for example: index.content.1.md
+index.content.2.md
+
+```thymeleaf
+<div class="container" th:if="${sections.containsKey('part')}">
+	<th:block th:each="part : ${sections.get('part')}">
+		<th:block th:utext="${part.content}"></th:block>
+	</th:block>
+</div>
 ```
