@@ -31,9 +31,11 @@ Each section can have its own rendering template.
 
 ### Naming convention
 Assume you content page is names: index.md
-Your sections must be named as follows: index.<section_name>.md
+
+Your sections must be named as follows: index.<section_name>.md  
 for example: index.content.md
-If your sections must be in a specific order, use this naming: index.<section_name>.<index>.md
+
+If your sections must be in a specific order, use this naming: index.<section_name>.<index>.md  
 for example: index.content.1.md
 index.content.2.md
 
