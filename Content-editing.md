@@ -27,6 +27,7 @@ menu:
 Whenever you need to provide more complex content on a page, sections come in handy. 
 Sections are just like simple content pages, but are not found via the nodeListFunction or navigationFunction, but are assigned to a page.
 You can have multiple content files for the same section.
+Each section can have its own rendering template.
 
 ### Naming convention
 Assume you content page is names: index.md
@@ -36,7 +37,8 @@ If your sections must be in a specific order, use this naming: index.<section_na
 for example: index.content.1.md
 index.content.2.md
 
-```thymeleaf
+### Accessing sections in template code
+```html
 <div class="container" th:if="${sections.containsKey('part')}">
 	<th:block th:each="part : ${sections.get('part')}">
 		<th:block th:utext="${part.content}"></th:block>
