@@ -1,3 +1,11 @@
+## Content file format
+```markdownd
+---
+title: Startpage
+---
+
+Here comes the content of your page, formatted with markdown
+```
 Frontematter header is default yaml!
 
 Content Files contains to areas. The header and the content area.
