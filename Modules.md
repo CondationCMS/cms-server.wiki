@@ -22,3 +22,7 @@ modules:
 * freemarker-module
 * pebble-module
 * thymeleaf-module
+
+## Search modukle
+
+With release 2.5.0 cms provides full text search via a search-module with a minimal http interface to integration into your project.
