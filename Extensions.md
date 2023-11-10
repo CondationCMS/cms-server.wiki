@@ -86,4 +86,16 @@ let content = $files.readContent("extras/products.json")
 ```
 
 #### tags
-#65 
+With [#65](https://github.com/thmarx/cms/issues/65) we added support for tags.
+```
+$tags.addTag(
+	"youtube",
+	(params) => `<iframe width="${params.getOrDefault("width", "560")}" height="${params.getOrDefault("height", "315")}" src="https://www.youtube.com/embed/${params.getOrDefault("video", "")}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
+)
+```
+
+*Usage in markdown*
+```markdown
+[[youtube video='C0DPdy98e4c'/]]
+```
+
