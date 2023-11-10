@@ -84,3 +84,6 @@ import { $files } from 'system/files.mjs';
 
 let content = $files.readContent("extras/products.json")
 ```
+
+#### tags
+#65 
