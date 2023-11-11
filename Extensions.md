@@ -100,8 +100,8 @@ $tags.addTag(
 ```
 
 *conventions*
-Tag name: only valid characters are a-z, A-Z, 0-9 and underscore
-Multiple attributes uses the **_,_** as delimiter, e.q. 
+Tag name: only valid characters are a-z, A-Z, 0-9 and underscore  
+Multiple attributes uses the **_,_** as delimiter, e.q.   
 ```
 [[youtube video='C0DPdy98e4c',width='256',height='512'/]]
 ```
