@@ -99,3 +99,22 @@ $tags.addTag(
 [[youtube video='C0DPdy98e4c'/]]
 ```
 
+*conventions*
+Tag name: only valid characters are a-z, A-Z, 0-9 and underscore
+Multiple attributes uses the **_,_** as delimiter, e.q. 
+```
+[[youtube video='C0DPdy98e4c',width='256',height='512'/]]
+```
+
+Tags can be in short and log format. The youtube example above is using the short format. If your tag should work with complex text input, which is impossible to handle with attribute, you can use the long form. The content between opening and closing tag is accessible in params with the key **content**.
+
+```javascript
+$tags.addTag(
+	"mark",
+	(params) => `<mark>${params.getOrDefault("content", "")}</mark>`
+)
+```
+
+```
+[[mark]]Here is the content[[/mark]]
+```
