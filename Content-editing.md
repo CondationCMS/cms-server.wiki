@@ -46,3 +46,7 @@ for example: index.content.1.md and index.content.2.md
 	</th:block>
 </div>
 ```
+
+## TAGs
+With version 2.6.0 we introduce TAGS to extend content rendering with custom functionality without extending the markdown renderer itselfs.
+[per host config](https://github.com/thmarx/cms/wiki/Installation#per-host-config)
