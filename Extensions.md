@@ -1,6 +1,6 @@
 Extension are writen in good old JavaScript.
 
-Put your extension into the _host_**/extensions** folder. 
+Put your extension into the _host_**/extension** folder. 
 All files with the nameing convention _name_**.extension.js** are loaded ad system startup.
 
 ### Add custom http endpoint
