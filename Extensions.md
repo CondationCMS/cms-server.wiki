@@ -99,9 +99,11 @@ $tags.addTag(
 [[youtube video='C0DPdy98e4c'/]]
 ```
 
-*conventions*
-Tag name: only valid characters are a-z, A-Z, 0-9 and underscore  
+##### conventions
+Tag name: only valid characters are a-z, A-Z, 0-9 and underscore
+
 Multiple attributes uses the **_,_** as delimiter, e.q.   
+
 ```
 [[youtube video='C0DPdy98e4c',width='256',height='512'/]]
 ```
