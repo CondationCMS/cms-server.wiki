@@ -52,3 +52,18 @@ This nodeList call will return all content nodes in all subfolders of the folder
 ```javascript
 ${nodeList.from("/blog/*").list()}
 ```
+
+
+### Query nodes
+
+The query-function allows you to query nodes by meta attributes.
+
+```html
+<th:block th:each="featured : ${query.create().where('featured').is(true).get(0, 1)}">
+    <div class="featured">
+        <h3 th:text="${featured.name}"></h3>
+	<a th:href="${featured.path}">goto</a>
+    </div>
+</th:block>
+```
+
