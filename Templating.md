@@ -59,7 +59,7 @@ ${nodeList.from("/blog/*").list()}
 The query-function allows you to query nodes by meta attributes.
 
 ```html
-<th:block th:each="featured : ${query.create().where('featured').eq(true).get(0, 1)}">
+<th:block th:each="featured : ${query.create().where('featured', true).get(0, 1)}">
     <div class="featured">
         <h3 th:text="${featured.name}"></h3>
 	<a th:href="${featured.path}">goto</a>
