@@ -1,6 +1,7 @@
 * [Thymeleaf](https://thymeleaf.org)
 * [Pebble](https://pebbletemplates.io/)
 * [Apache Freemarker](https://freemarker.apache.org/)
+* [Pug](https://github.com/neuland/pug4j)
 
 For information about configuration of template engien to be used see the [per host config](https://github.com/thmarx/cms/wiki/Installation#per-host-config)
 
