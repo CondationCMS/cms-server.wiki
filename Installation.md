@@ -2,10 +2,11 @@
 
 Installation is very simple. Just download the current version from https://github.com/thmarx/cms/releases 
 and extract into desired folder.
+cms comes with an embedded web server, so there is no need to run an apache, nginx or any other web server.
 
 ## Configuration
 
-We have to kinds of configuration, global and per host configurations.
+We have two kinds of configuration, global and per host configurations.
 
 ### Global config
 
