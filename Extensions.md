@@ -85,10 +85,10 @@ import { $files } from 'system/files.mjs';
 let content = $files.readContent("extras/products.json")
 ```
 
-#### tags
-With [#65](https://github.com/thmarx/cms/issues/65) we added support for tags.
+#### shortcodes 
+With [#65](https://github.com/thmarx/cms/issues/65) we added support for shortcode.
 ```javascript
-$tags.addTag(
+$shortcodes.register(
 	"youtube",
 	(params) => `<iframe width="${params.getOrDefault("width", "560")}" height="${params.getOrDefault("height", "315")}" src="https://www.youtube.com/embed/${params.getOrDefault("video", "")}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
 )
@@ -100,7 +100,7 @@ $tags.addTag(
 ```
 
 ##### conventions
-Tag name: only valid characters are a-z, A-Z, 0-9 and underscore
+Shortcodes name: only valid characters are a-z, A-Z, 0-9 and underscore
 
 Multiple attributes uses the **_,_** as delimiter, e.q.   
 
@@ -108,10 +108,10 @@ Multiple attributes uses the **_,_** as delimiter, e.q.
 [[youtube video='C0DPdy98e4c',width='256',height='512'/]]
 ```
 
-Tags can be in short and log format. The youtube example above is using the short format. If your tag should work with complex text input, which is impossible to handle with attribute, you can use the long form. The content between opening and closing tag is accessible in params with the key **content**.
+Shortcodes can be in short and log format. The youtube example above is using the short format. If your shortcode should work with complex text input, which is impossible to handle with attribute, you can use the long form. The content between opening and closing tag is accessible in params with the key **content**.
 
 ```javascript
-$tags.addTag(
+$shortcodes.register(
 	"mark",
 	(params) => `<mark>${params.getOrDefault("content", "")}</mark>`
 )
