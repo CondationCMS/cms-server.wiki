@@ -49,13 +49,13 @@ for example: index.content.1.md and index.content.2.md
 
 ## ShortCodes 
 With version 2.6.0 we introduce shortcodes to extend content rendering with custom functionality without extending the markdown renderer itself.
-How to define custom tags is described in the documentation for extension under [tags](https://github.com/thmarx/cms/wiki/Extensions#tags).
+How to define custom shortcode is described in the documentation for extension under [shortcodes](https://github.com/thmarx/cms/wiki/Extensions#shortcodes).
 
-Here is the example usage of the simple youtube tag, described in the extensions documentation.
+Here is the example usage of the simple youtube shortcode, described in the extensions documentation.
 ```
 [[youtube video='C0DPdy98e4c'/]]
 ```
 
-Tags are rendered before the markdown rendering takes place. So Theoretical, it is possible for a tag implementation to return valid markdown code. But in practice tags are used to add functionality, which is not covered by markdown. So you would return some html.
+Shortcodes are rendered before the markdown rendering takes place. So Theoretical, it is possible for a shortcode implementation to return valid markdown code. But in practice shortcodes are used to add functionality, which is not covered by markdown. So you would return some html.
 
-The cms does not provide any tag, but this can change in future.
+The cms does not provide any shortcode, but this can change in future.
