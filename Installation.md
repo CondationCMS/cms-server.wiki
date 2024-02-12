@@ -12,14 +12,12 @@ We have two kinds of configuration, global and per host configurations.
 
 First there is the application.properties. 
 Here you can config the **port** and the **ip** the server will listen on.
-Your options for **server.engine** are _undertow_ and _jetty_.
 Setting the _dev_ mode to true, will disable most caches. For production you should definitly set this to false.
 
 **Example server config**
 ```properties
 server.port=8080
 server.ip=127.0.0.1
-server.engine=jetty
 dev=true
 ```
 
@@ -27,11 +25,11 @@ dev=true
 
 The per host config is not shared between virtual hosts.
 
-*hostname* is the hostname under witch the virtual host should be reachable.  
+*hostname* is the hostname under which the virtual host should be reachable.  
 *tempate.engine* the template engine to be used for this virtual host. 
 Your options here are currently _freemarker_, _thymeleaf_ and _pebble_. 
 *markdown.engine* the markdown rendering engine used for this virtual host.
-Options are _flexmark_ and _markedjs_.
+Options are _flexmark_,  _markedjs_ and _markedj_.
 *modules.active*, all used module have to be listed here. In case you miss one, maybe there will be no markdown renderer available. Most times you just need one markdown renderer and one template engine.
 
 **Example host config**
